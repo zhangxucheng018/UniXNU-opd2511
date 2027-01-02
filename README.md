@@ -8,6 +8,14 @@
 
 ## 简体中文
 
+> [!IMPORTANT]
+> **架构迁移公告**：**OPPO Pad 5 Pro（`OPD2511` / 海外 `OPD2512`）** 项目目前已迁移至 **YouNiXNU 新架构**（`device/oppo/opd2511` 设备树、14 个独立组件化板级驱动、`IcelandWifi` 全源码编译 125 个 `Ath12kWifi` 对象、`sched1`–`sched6` 调度优化子集、`gpu-bundle-system=1` 移除，并同步 Safari `WebKit.GPU` 卡死、QQ/ANGLE 与 Chrome 159 WebGL2 修复；**当前待 `OPD2511` 真机验证**）。
+>
+> - **新架构开源仓库（零二进制，暂不提供 Apple ID / iCloud / Apple Music 在线联网组件）**：https://github.com/zhangxucheng018/YouNiXNU-opd2511-public
+> - **安装与构建教程**：https://github.com/zhangxucheng018/YouNiXNU-opd2511-public/blob/main/INSTALL.md
+>
+> 本仓库（`UniXNU-opd2511`）保留为旧版 Format 2 历史归档与参考。
+
 **OPPO Pad 5 Pro 国行版（`OPD2511`）** 的纯源码 UniXNU Format 2 设备仓库（海外版同平台型号为 `OPD2512`），硬件平台为高通 **SM8850P（第五代骁龙 8 至尊版 / Snapdragon 8 Elite Gen 5）**、13.2 英寸 `3392×2400` LCD（最高 144 Hz）、UFS 4.1（256 / 512 GB）、67W SUPERVOOC + 67W UFCS 与 Adreno 840 GPU，目标系统为 **macOS 27.3（`26C5035r`，`arm64e`）**。
 
 本仓库采用 **方案 B（独立设备仓 + `upstream` 同步）**：从同源姊妹机型一加平板 3 Pro（`OPD2513` / [`UniXNU/UniXNU-iceland`](https://github.com/UniXNU/UniXNU-iceland)）分叉建立，**源码已同步至 `v2026.12.30`**（跳过 3 个二进制 `.icns` 图标），刻意保持 `package/`、`patches/xnu-12377/`、`scripts/` 文件名与符号不变以便持续同步上游更新。
@@ -68,6 +76,14 @@ python3 scripts/porting-record.py check --device ../UniXNU-opd2511
 ---
 
 ## English
+
+> [!IMPORTANT]
+> **Architecture Migration Notice**: **OPPO Pad 5 Pro (`OPD2511` / global `OPD2512`)** has migrated to the **YouNiXNU new architecture** (`device/oppo/opd2511` device tree, 14 standalone board driver components, from-source `Ath12kWifi` 125-object build, `sched1`–`sched6` scheduling subset, `gpu-bundle-system=1` removal, and Safari `WebKit.GPU` / QQ / Chrome 159 WebGL2 fixes; **pending live `OPD2511` hardware verification**).
+>
+> - **New source-only repository (zero binaries, no Apple ID / iCloud / Apple Music online services)**: https://github.com/zhangxucheng018/YouNiXNU-opd2511-public
+> - **Build & installation guide**: https://github.com/zhangxucheng018/YouNiXNU-opd2511-public/blob/main/INSTALL.md
+>
+> This repository (`UniXNU-opd2511`) is kept as a legacy Format 2 archive and reference.
 
 Source-only UniXNU Format 2 device repository for **OPPO Pad 5 Pro CN (`OPD2511`)** (global variant: `OPD2512`), powered by Qualcomm **SM8850P / Snapdragon 8 Elite Gen 5**, 13.2" `3392×2400` 144 Hz LCD, UFS 4.1 256/512 GB, 67W SUPERVOOC + 67W UFCS, and Adreno 840, targeting **macOS 27.3 (`26C5035r`, `arm64e`)**.
 
